@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dedjpx4f8px3j"]
+
+[ext_resource type="Script" uid="uid://b1br7gkhc8p0e" path="res://Scripts/home.gd" id="1_uq2cn"]
+
+[node name="UI" type="CanvasLayer" unique_id=499459370]
+script = ExtResource("1_uq2cn")
+
+[node name="Home" type="Button" parent="." unique_id=1189265807]
+offset_right = 100.0
+offset_bottom = 100.0
+text = "Home
+"
+
+[node name="Mute" type="CheckButton" parent="." unique_id=1900076913]
+offset_top = 100.0
+offset_right = 93.0
+offset_bottom = 131.0
+text = "Mute:"
+
+[connection signal="pressed" from="Home" to="." method="_on_home_pressed"]
+[connection signal="toggled" from="Mute" to="." method="_on_mute_toggled"]

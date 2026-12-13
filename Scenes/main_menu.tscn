@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://fft6h1kwrimw"]
+
+[ext_resource type="Script" uid="uid://dtxnua7ii6lsi" path="res://Scripts/main_menu.gd" id="1_28flt"]
+[ext_resource type="PackedScene" uid="uid://dedjpx4f8px3j" path="res://Scenes/home.tscn" id="2_48xlc"]
+
+[node name="MainMenu" type="Node2D" unique_id=327092336]
+script = ExtResource("1_28flt")
+
+[node name="ButtonManager" type="Control" parent="." unique_id=1093960560]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Levels" type="Button" parent="ButtonManager" unique_id=1270453779]
+layout_mode = 0
+offset_left = 760.0
+offset_top = 480.0
+offset_right = 1160.0
+offset_bottom = 600.0
+text = "Levels
+"
+
+[node name="Quit" type="Button" parent="ButtonManager" unique_id=1012258487]
+layout_mode = 0
+offset_left = 760.0
+offset_top = 700.0
+offset_right = 1160.0
+offset_bottom = 820.0
+text = "Exit"
+
+[node name="UI" parent="." unique_id=499459370 instance=ExtResource("2_48xlc")]
+
+[connection signal="pressed" from="ButtonManager/Levels" to="." method="_on_levels_pressed"]
+[connection signal="pressed" from="ButtonManager/Quit" to="." method="_on_exit_pressed"]
