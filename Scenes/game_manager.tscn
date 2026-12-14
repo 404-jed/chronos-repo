@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://biiqllk6sg0bd"]
+
+[ext_resource type="Script" uid="uid://c2wiu4qtdhelt" path="res://Scripts/game_manager.gd" id="1_oj352"]
+
+[node name="GameManager" type="Node2D" unique_id=523021642]
+script = ExtResource("1_oj352")
+
+[node name="GameHUD" type="CanvasLayer" parent="." unique_id=525447755]
+
+[node name="ProgressBars" type="Control" parent="GameHUD" unique_id=522924653]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CPU" type="TextureProgressBar" parent="GameHUD/ProgressBars" unique_id=1724981137]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 40.0
+
+[node name="Player" type="TextureProgressBar" parent="GameHUD/ProgressBars" unique_id=242112872]
+layout_mode = 0
+offset_top = 100.0
+offset_right = 400.0
+offset_bottom = 140.0
+
+[node name="Labels" type="Control" parent="GameHUD" unique_id=1858814883]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="RoundLabel" type="Label" parent="GameHUD/Labels" unique_id=583223650]
+layout_mode = 0
+offset_top = 466.0
+offset_right = 200.0
+offset_bottom = 666.0
+
+[node name="TimerLabel" type="Label" parent="GameHUD/Labels" unique_id=41745473]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="TrackerLabel" type="Label" parent="GameHUD/Labels" unique_id=1923632147]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="TaskArea" type="Control" parent="." unique_id=1995559627]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ButtonContainer" type="GridContainer" parent="TaskArea" unique_id=1925197477]
+layout_mode = 0
+offset_left = 1150.0
+offset_top = 260.0
+offset_right = 1650.0
+offset_bottom = 760.0
